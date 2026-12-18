@@ -1,0 +1,6 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+
+The metadata, catalog index, and pack definitions in this repository are dedicated to the
+public domain under CC0 1.0. Individual open-source assets bundled inside each `.gbpack`
+retain their respective permissive open licenses (MIT, Apache-2.0, CC0, ISC, or SIL OFL 1.1)
+as documented in each pack's `NOTICE.md`.
